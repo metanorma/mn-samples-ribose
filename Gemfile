@@ -1,6 +1,6 @@
 source "https://rubygems.org"
 
-gem "metanorma-cli", github: "metanorma/metanorma-cli", branch: "main"
+gem "metanorma-cli"
 gem "metanorma-ribose", github: "metanorma/metanorma-ribose", branch: "main"
 gem "relaton", "~> 3.1.1"
 gem "pubid", "~> 2.0"
